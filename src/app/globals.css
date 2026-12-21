@@ -1,0 +1,157 @@
+
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #080e19;
+  --foreground: #f1f5f9;
+  --scrollbar-thumb: #334155;
+
+  /* Animation/SVG tokens (dark values) */
+  --ink-hi: #f1f5f9;
+  --ink: #cbd5e1;
+  --ink-mid: #94a3b8;
+  --ink-lo: #64748b;
+  --line: #475569;
+  --line-lo: #334155;
+  --wall-text: #ede9fe;
+  --wall-text-2: #ddd6fe;
+  --ok: #86efac;
+  --warn: #fcd34d;
+  --info: #7dd3fc;
+  --bad: #f87171;
+  --slab-top: #1e293b;
+  --slab-left: #172033;
+  --slab-right: #0f1829;
+  --slab-stroke: #334155;
+  --gray-top: #94a3b8;
+  --gray-left: #64748b;
+  --gray-right: #475569;
+  --gray-stroke: #1e293b;
+  --dead-top: #3b1d24;
+  --dead-left: #2a151b;
+  --dead-right: #1d0f13;
+  --dead-stroke: #7f1d1d;
+  --lost-top: #450a0a;
+  --lost-left: #7f1d1d;
+  --lost-right: #450a0a;
+  --lost-stroke: #fca5a5;
+}
+
+/* Light theme: mirror the slate scale (50<->950 ...) so every slate-* utility flips automatically,
+   and use darker shades of accent colours for text/tinted backgrounds so they stay readable. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --scrollbar-thumb: #cbd5e1;
+
+  --ink-hi: #0f172a;
+  --ink: #334155;
+  --ink-mid: #475569;
+  --ink-lo: #64748b;
+  --line: #94a3b8;
+  --line-lo: #cbd5e1;
+  --wall-text: #5b21b6;
+  --wall-text-2: #6d28d9;
+  --ok: #15803d;
+  --warn: #b45309;
+  --info: #0369a1;
+  --bad: #dc2626;
+  --slab-top: #e2e8f0;
+  --slab-left: #cbd5e1;
+  --slab-right: #94a3b8;
+  --slab-stroke: #94a3b8;
+  --gray-top: #cbd5e1;
+  --gray-left: #94a3b8;
+  --gray-right: #64748b;
+  --gray-stroke: #475569;
+  --dead-top: #fecaca;
+  --dead-left: #fca5a5;
+  --dead-right: #f87171;
+  --dead-stroke: #b91c1c;
+  --lost-top: #fee2e2;
+  --lost-left: #fca5a5;
+  --lost-right: #f87171;
+  --lost-stroke: #b91c1c;
+
+  --color-slate-50: #020617;
+  --color-slate-100: #0f172a;
+  --color-slate-200: #1e293b;
+  --color-slate-300: #334155;
+  --color-slate-400: #475569;
+  --color-slate-500: #64748b;
+  --color-slate-600: #94a3b8;
+  --color-slate-700: #cbd5e1;
+  --color-slate-800: #e2e8f0;
+  --color-slate-900: #f1f5f9;
+  --color-slate-950: #f8fafc;
+
+  --color-blue-400: #2563eb;
+  --color-blue-500: #1d4ed8;
+  --color-sky-300: #0369a1;
+  --color-sky-400: #0284c7;
+  --color-sky-900: #bae6fd;
+  --color-sky-950: #e0f2fe;
+  --color-amber-300: #b45309;
+  --color-amber-400: #d97706;
+  --color-amber-900: #fde68a;
+  --color-amber-950: #fef3c7;
+  --color-emerald-300: #047857;
+  --color-emerald-400: #059669;
+  --color-emerald-900: #a7f3d0;
+  --color-emerald-950: #d1fae5;
+  --color-red-300: #b91c1c;
+  --color-red-400: #dc2626;
+  --color-red-900: #fecaca;
+  --color-red-950: #fee2e2;
+  --color-violet-300: #6d28d9;
+  --color-violet-400: #7c3aed;
+  --color-violet-900: #ddd6fe;
+  --color-violet-950: #ede9fe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.3);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 10px;
+}
